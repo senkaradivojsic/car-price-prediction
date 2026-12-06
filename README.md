@@ -1,13 +1,13 @@
-Predviđanje cena automobila (Car Price Prediction)
+# Predviđanje cena automobila (Car Price Prediction)
 
-1. O projektu
+## 1. O projektu
 
 Ovaj projekat se bavi predviđanjem cena polovnih automobila primenom algoritama mašinskog učenja.
 Da bi došli do najboljeg ml modela moramo proći kroz analizu podataka o automobilima, njihovo čišćenje i pripremu za modelovanje, 
 kroz razvoj dodatnih karakteristika (feature engineering), treniranje i evaluaciju više regresionih modela,
 kao i izbor modela koji daje najbolje rezultate u predviđanju cena.
 
-2. Skup podataka (Dataset)
+## 2. Skup podataka (Dataset)
 
 Projekat koristi skup podataka koji sadrži informacije o polovnim automobilima.
 Originalni skup podataka sadrži:
@@ -30,7 +30,7 @@ Podaci obuhvataju sledeće karakteristike:
 
 Ciljna promenljiva je priceUSD, koja predstavlja cenu automobila izraženu u američkim dolarima.
 
-3. Struktura projekta
+## 3. Struktura projekta
 
 Projekat je organizovan kroz sledeće direktorijume:
 
@@ -39,7 +39,7 @@ Projekat je organizovan kroz sledeće direktorijume:
 - notebooks/ – Jupyter sveske koje sadrže analizu podataka i eksperimente.
 - src/ – Python skripte za čišćenje podataka, pripremu, kreiranje dodatnih karakteristika, treniranje i evaluaciju modela.
 
-4. Čišćenje i priprema podataka
+## 4. Čišćenje i priprema podataka
 
 Proces pripreme podataka obuhvata:
 
@@ -50,7 +50,7 @@ Proces pripreme podataka obuhvata:
 - Kreiranje dodatnih karakteristika (Feature Engineering).
 - Kodiranje kategorijskih promenljivih i skaliranje numeričkih promenljivih gde je potrebno.
 
-5. Korišćeni modeli mašinskog učenja
+## 5. Korišćeni modeli mašinskog učenja
 
 U projektu su testirana četiri regresiona algoritma:
 
@@ -59,7 +59,7 @@ U projektu su testirana četiri regresiona algoritma:
 - Random Forest Regressor
 - Gradient Boosting Regressor
 
-6. Rezultati modela
+## 6. Rezultati modela
 
 Za evaluaciju modela korišćene su sledeće metrike: MAE, MSE, RMSE i R².
 
@@ -70,7 +70,7 @@ Za evaluaciju modela korišćene su sledeće metrike: MAE, MSE, RMSE i R².
 | Linear Regression | 2097.55 | 19683120 | 4436.57 | 0.7151 |
 | **Random Forest** | **1062.21** | **6075837** | **2464.92** | **0.9121** |
 
-7. Izbor konačnog modela
+## 7. Izbor konačnog modela
 
 Kao konačni model izabran je Random Forest Regressor jer je ostvario najbolje rezultate među testiranim algoritmima.
 
@@ -79,7 +79,7 @@ Na osnovu ostvarenih rezultata, Random Forest Regressor izabran je kao konačni 
 Visoka vrednost R² metrike i relativno niska MAE vrednost ukazuju na dobru sposobnost modela da prepozna složene odnose
 između karakteristika automobila i njihove tržišne cene.
 
-8. Izvor dataseta
+## 8. Izvor dataseta
 
 Originalni skup podataka dostavljen je u okviru praktičnog zadatka na IT Academy. Dataset sadrži podatke o polovnim automobilima, uključujući njihove karakteristike i cene.
 
@@ -87,7 +87,7 @@ Link do dataseta u ovom projektu:
 
 https://github.com/senkaradivojsic/car-price-prediction/blob/main/data/cars.csv
 
-9. Pokretanje projekta
+## 9. Pokretanje projekta
 
 - Klonirati GitHub repozitorijum:
 
