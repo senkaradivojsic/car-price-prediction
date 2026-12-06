@@ -59,26 +59,46 @@ U projektu su testirana četiri regresiona algoritma:
 - Random Forest Regressor
 - Gradient Boosting Regressor
 
-Za evaluaciju modela korišćene su sledeće metrike:
+6. Rezultati modela
 
-- MAE – srednja apsolutna greška.
-- MSE – srednja kvadratna greška.
-- RMSE – koren srednje kvadratne greške.
-- R² – koeficijent determinacije.
+Za evaluaciju modela korišćene su sledeće metrike: MAE, MSE, RMSE i R².
 
-6. Rezultati modelovanja
-
-Model Random Forest Regressor ostvario je najbolje ukupne rezultate.
-
-MAE: 1.062
-
-R²: 0,9121
-
-Model objašnjava približno 91,21% varijabilnosti cena automobila, uz prosečno apsolutno odstupanje predviđene cene od približno 1.062 USD.
+| Model | MAE | MSE | RMSE | R² |
+|---|---:|---:|---:|---:|
+| Decision Tree | 1357.13 | 9769815 | 3125.67 | 0.8586 |
+| Gradient Boosting | 1539.67 | 7966689 | 2822.53 | 0.8847 |
+| Linear Regression | 2097.55 | 19683120 | 4436.57 | 0.7151 |
+| **Random Forest** | **1062.21** | **6075837** | **2464.92** | **0.9121** |
 
 7. Izbor konačnog modela
 
 Kao konačni model izabran je Random Forest Regressor jer je ostvario najbolje rezultate među testiranim algoritmima.
 
+Na osnovu ostvarenih rezultata, Random Forest Regressor izabran je kao konačni model jer je ostvario najbolje ukupne rezultate među testiranim modelima, sa vrednošću R² od 0.9121 i MAE od približno 1.062 USD.
+
 Visoka vrednost R² metrike i relativno niska MAE vrednost ukazuju na dobru sposobnost modela da prepozna složene odnose
 između karakteristika automobila i njihove tržišne cene.
+
+8. Izvor dataseta
+
+Originalni skup podataka dostavljen je u okviru praktičnog zadatka na IT Academy. Dataset sadrži podatke o polovnim automobilima, uključujući njihove karakteristike i cene.
+
+Link do dataseta u ovom projektu:
+
+https://github.com/senkaradivojsic/car-price-prediction/blob/main/data/cars.csv
+
+9. Pokretanje projekta
+
+- Klonirati GitHub repozitorijum:
+
+  git clone https://github.com/senkaradivojsic/car-price-prediction.git
+
+- Ući u direktorijum projekta:
+
+  cd car-price-prediction
+
+- Instalirati potrebne biblioteke:
+
+  pip install -r requirements.txt
+
+- Otvoriti Jupyter Notebook iz foldera `notebooks` i pokrenuti ćelije redom.
