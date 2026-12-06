@@ -72,6 +72,7 @@ def _convert_numeric_columns(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
     numeric_columns = [
         "priceUSD",
+        "year",
         "mileage_km",
         "volume_cm3"
     ]
